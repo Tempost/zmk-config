@@ -8,9 +8,9 @@ config ZMK_BLE_EXPERIMENTAL_FEATURES
   default y
 
 config ZMK_POINTING
-  default y 
+  default y
 
-if SHIELD_DONGLE
+if SHIELD_CYGNUS_DONGLE
   config ZMK_KEYBOARD_NAME
     default "Cygnus Dongle"
 
@@ -22,9 +22,6 @@ if SHIELD_DONGLE
 
   config ZMK_SLEEP
     default y
-
-  config BT_MAX_CONN
-    default 7
 
   config BT_MAX_CONN
     default 7

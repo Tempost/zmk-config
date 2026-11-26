@@ -10,4 +10,4 @@ modules/
 zephyr/
 zmk/
 .cache/
-*.u2f
+*.uf2

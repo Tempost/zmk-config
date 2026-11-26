@@ -1,7 +1,7 @@
 // Copyright 2022 Manna Harbour
 // https://github.com/manna-harbour/miryoku
 
-#if !defined (MIRYOKU_LAYOUTMAPPING_CORNE)
+#if !defined (MIRYOKU_LAYOUTMAPPING_CYGNUS)
 
 #define MIRYOKU_LAYOUTMAPPING_CYGNUS( \
 K00, K01, K02, K03, K04,      K05, K06, K07, K08, K09, \

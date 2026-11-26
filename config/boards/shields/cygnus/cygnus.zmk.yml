@@ -8,6 +8,6 @@ features:
   - keys
   - handwired
 siblings:
+  - cygnus_dongle
   - cygnus_left
   - cygnus_right
-
